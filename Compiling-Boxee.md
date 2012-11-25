@@ -9,22 +9,23 @@ boxee-sources-1.5.1-b6a5be1.tar.xz
 Intel-13.11.232647-dist.tar.bz2
 
 From a terminal window do:
-# sudo apt-get install wget patch flex bison gettext libtool autoconf cmake nasm gperf g++ gawk doxygen swig libsdl-image1.2-dev liblzo2-dev php5-cli libncurses5-dev
-# cd /tmp
-# wget http://launchpadlibrarian.net/24099622/python2.4-minimal_2.4.6-1ubuntu3_i386.deb
-# sudo dpkg --install python2.4-minimal_2.4.6-1ubuntu3_i386.deb
+    # sudo apt-get install wget patch flex bison gettext libtool autoconf cmake nasm gperf g++ gawk doxygen swig libsdl-image1.2-dev liblzo2-dev php5-cli libncurses5-dev
+    # cd /tmp
+    # wget http://launchpadlibrarian.net/24099622/python2.4-minimal_2.4.6-1ubuntu3_i386.deb
+    # sudo dpkg --install python2.4-minimal_2.4.6-1ubuntu3_i386.deb
+
 
 Then install the IntelCE SDK by going into wherever you downloaded the intel sdk and then:
-# cd BASE
-# ./installer
-# cd ../GPL
-# ./installer
+    # cd BASE
+    # ./installer
+    # cd ../GPL
+    # ./installer
 
 The configure and install the SDK:
-# cd ~
-# cd IntelCE-13.232647
-# make menuconfig
+    # cd ~
+    # cd IntelCE-13.232647
+    # make menuconfig
 accept the default settings once they come up
-# sudo make
+    # sudo make
 
 After this is complete you should have the CE4100 SDK installed!
