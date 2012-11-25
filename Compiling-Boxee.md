@@ -10,7 +10,7 @@ Intel-13.11.232647-dist.tar.bz2
 
 From a terminal window do:
 <pre>
-# sudo apt-get install wget patch flex bison gettext libtool autoconf cmake nasm gperf g++ gawk doxygen swig libsdl-image1.2-dev liblzo2-dev php5-cli libncurses5-dev
+# sudo apt-get install wget patch flex bison gettext libtool autoconf cmake nasm gperf g++ gawk doxygen swig libsdl-image1.2-dev liblzo2-dev php5-cli libncurses5-dev texinfo
 # cd /tmp
 # wget http://launchpadlibrarian.net/24099622/python2.4-minimal_2.4.6-1ubuntu3_i386.deb
 # sudo dpkg --install python2.4-minimal_2.4.6-1ubuntu3_i386.deb
@@ -34,5 +34,7 @@ accept the default settings once they come up
 <pre>
 # sudo make
 </pre>
+
+This will fail at building the display module. To circumvent edit the file package/display/display.mk and in DISPLAY_DEPS remove hdmi_hdcp .
 
 After this is complete you should have the CE4100 SDK installed!
