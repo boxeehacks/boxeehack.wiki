@@ -43,3 +43,27 @@ There are still some things that fail, but not yet sure if essential. Try:
 </pre>
 
 After this is complete you should have the CE4100 SDK installed!
+
+Now setup the Boxee side:
+<pre>
+# sudo mkdir /opt/canmore
+# sudo ln -s $HOME/IntelCE-13.232647/build_i686/staging_dir /opt/canmore/IntelCE
+# sudo ln -s $HOME/IntelCE-13.232647/build_i686/staging_dir/bin /opt/canmore/toolchains
+# sudo ln -s $HOME/IntelCE-13.232647/project_build_i686/IntelCE/root /opt/canmore/targetfs
+# sudo ln -s $HOME/IntelCE-13.232647 /opt/canmore/sdk
+</pre>
+
+Edit your .bashrc and add /opt/canmore/toolchains to the PATH. E.g. by adding:
+<pre>
+export PATH=/opt/canmore/toolchains:$PATH
+</pre>
+
+Open a new terminal. You should now be able to test whether everything works by running:
+<pre>
+# i686-cm-linux-gcc
+</pre>
+
+This currently still fails horribly. Guess we'll have to fix all build errors manually.
+
+# cd /opt/canmore
+# sudo tar xvfJ $(SRC)/canmore/local.tar.xz
