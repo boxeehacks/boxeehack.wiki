@@ -63,7 +63,10 @@ Open a new terminal. You should now be able to test whether everything works by 
 # i686-cm-linux-gcc
 </pre>
 
-This currently still fails horribly. Guess we'll have to fix all build errors manually.
+The build currently still fails horribly. So maybe we'll have to fix more build errors manually.
 
-# cd /opt/canmore
-# sudo tar xvfJ $(SRC)/canmore/local.tar.xz
+We need to prepare some things for the Boxee build:
+<pre>
+# cd /opt/canmore/IntelCE/include
+# sudo mv config.h config.h.orig
+</pre>
