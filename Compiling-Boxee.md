@@ -1,0 +1,30 @@
+This is just a placeholder for me to put down stuff related to my attempt to compile Boxee.
+
+First you'll need to install Ubuntu Desktop (12.10). I've done so using VMWare Fusion.
+
+After install is complete, download and extract both the IntelCE SDK and the Boxee 1.5.1 source. It can be found at bbx.boxee.tv . Just log in with your boxee account and you'll find it in the downloads section.
+
+Versions I've been using are:
+boxee-sources-1.5.1-b6a5be1.tar.xz
+Intel-13.11.232647-dist.tar.bz2
+
+From a terminal window do:
+# sudo apt-get install wget patch flex bison gettext libtool autoconf cmake nasm gperf g++ gawk doxygen swig libsdl-image1.2-dev liblzo2-dev php5-cli libncurses5-dev
+# cd /tmp
+# wget http://launchpadlibrarian.net/24099622/python2.4-minimal_2.4.6-1ubuntu3_i386.deb
+# sudo dpkg --install python2.4-minimal_2.4.6-1ubuntu3_i386.deb
+
+Then install the IntelCE SDK by going into wherever you downloaded the intel sdk and then:
+# cd BASE
+# ./installer
+# cd ../GPL
+# ./installer
+
+The configure and install the SDK:
+# cd ~
+# cd IntelCE-13.232647
+# make menuconfig
+accept the default settings once they come up
+# sudo make
+
+After this is complete you should have the CE4100 SDK installed!
