@@ -70,3 +70,23 @@ We need to prepare some things for the Boxee build:
 # cd /opt/canmore/IntelCE/include
 # sudo mv config.h config.h.orig
 </pre>
+
+Then create the powervr.ini and platform_config.hcfg files:
+<pre>
+# sudo nano /etc/powervr.ini
+</pre>
+Fill it with:
+<pre>
+DisableHWTextureUpload=1
+</pre>
+
+Then:
+<pre>
+# sudo mkdir /etc/platform_config
+# sudo mkdir /etc/platform_config/ce4100
+# sudo nano /etc/platform_config/ce4100/platform_config.hcfg
+</pre>
+Fill it with:
+<pre>
+       media_base_address = 0x28000000
+</pre>
