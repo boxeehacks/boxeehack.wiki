@@ -37,6 +37,9 @@ accept the default settings once they come up
 
 This will fail at building the display module. To circumvent edit the file package/display/display.mk and in DISPLAY_DEPS remove hdmi_hdcp .
 
-The just run sudo make again, and the build should complete.
+There are still some things that fail, but not yet sure if essential. Try:
+<pre>
+# sudo make -k
+</pre>
 
 After this is complete you should have the CE4100 SDK installed!
