@@ -34,6 +34,12 @@ For TV Shows every TV Show must be in its own folder. And every episode must be 
 
 Boxee has one default boring music visualiser. Can we change that? Yes you can. You can FTP to your Boxee Box and put new visualisers in the projectm folder. These visualisers need to be in the **.milk** format. You can download loads from the ProjectM or XBMC website. We already put three in there to get you started.
 
+# Does installing BOXEE+ remove any functionality? Like e.g. LiveTV?
+
+Nope. Everything keeps working, we only added things. If something gets replaced (e.g. the home screen's featured content) then there will always be a setting to enable/disable it to get it back to the way it was.
+
+However we're just human and we forget things, or overlook things. So if something does break by accident, let us know by adding an issue on the Github issue list.
+
 # The install failed. What went wrong?
 
 First check:
