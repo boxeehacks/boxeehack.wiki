@@ -93,3 +93,4 @@ Fill it with:
 
 **Links**
 https://github.com/Boxee/client-3rdparty - Buildchain for all thirdparty binaries on Boxee Box
+https://build.pub.meego.com/package/show?package=xbmc-gles&project=home%3Aarfoll%3Axbmc-testing - XBMC for Meego (which runs on CE4100 hardware, like the Cocom)
