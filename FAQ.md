@@ -12,6 +12,8 @@ Every movie must be in its own folder. Within that folder next to the video file
    +- folder.jpg
    +- fanart.jpg</pre>
 
+### For TV Shows
+
 For TV Shows every TV Show must be in its own folder. And every episode must be in a separate Season folder for the season it is in. The fanart.jpg must then be placed in the main TV Show folder. Your TV Show folder should typically look like this:
 
 <pre>TVShows
