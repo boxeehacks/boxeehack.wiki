@@ -62,7 +62,7 @@ First check:
 
 * Your USB stick should be formatted and named BOXEE (all uppercase). Also make sure you use at least FAT32 or NTFS and **NOT** FAT (also known as FAT16)
 * Did you put the _content_ of the install folder on the USB disk? And not the entire install folder? You should in the root have only four things: _install.sh_, _uninstall.sh_, _debug.sh_ and _support_
-* Did you make any typos on the Boxee Box? You should _add_ the hack string (;sh /media/BOXEE/install.sh) to your hostname. So if your hostname is "boxeebox" (the default) then you should change it into "boxeebox;sh /media/BOXEE/install.sh"
+* Did you make any typos on the Boxee Box? You should _add_ the hack string (;sh /media/BOXEE/install.sh) to your hostname. So if your hostname is "boxeebox" (the default) then you should change it into "boxeebox;sh /media/BOXEE/install.sh". Copy everything exactly including spaces, slashes and capitals vs. lowercase.
 * Make sure you enabled the "Enable Windows file sharing" checkbox
 
 If it still doesn't work:
