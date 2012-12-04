@@ -90,3 +90,6 @@ Fill it with:
 <pre>
        media_base_address = 0x28000000
 </pre>
+
+**Links**
+https://github.com/Boxee/client-3rdparty - Buildchain for all thirdparty binaries on Boxee Box
