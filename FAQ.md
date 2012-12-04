@@ -30,6 +30,10 @@ For TV Shows every TV Show must be in its own folder. And every episode must be 
    |  +- ...
    +- ...</pre>
 
+# I like spiffy blobs and colors. I want more visualisers when listening to music
+
+Boxee has one default boring music visualiser. Can we change that? Yes you can. You can FTP to your Boxee Box and put new visualisers in the projectm folder. These visualisers need to be in the **.milk** format. You can download loads from the ProjectM or XBMC website. We already put three in there to get you started.
+
 # The install failed. What went wrong?
 
 First check:
