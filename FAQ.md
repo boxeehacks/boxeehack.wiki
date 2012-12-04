@@ -38,6 +38,14 @@ The 3D and Music overlays use the Genre to identify whether they should be displ
 
 To add the Music overlay do the same but then with either **Music** or **Concert**
 
+# How to use telnet and ftp
+
+First find the IP address of your Boxee Box. You'll find it in _Settings_->_Network_->_Network_. It should show under IP address the address you need to use. Then either on a command line, or using the windows Run command enter: `telnet [THAT.IP.ADDRESS] 2323`
+
+You should be greeted with a request for a password. The default password is "secret" but you can change that in the BOXEE+ settings menu.
+
+For FTP simply connect with your favorite FTP client to the same IP address you used for telnet.
+
 # I like spiffy blobs and colors. I want more visualisers when listening to music
 
 Boxee has one default boring music visualiser. Can we change that? Yes you can. You can FTP to your Boxee Box and put new visualisers in the projectm folder. These visualisers need to be in the **.milk** format. You can download loads from the ProjectM or XBMC website. We already put three in there to get you started.
