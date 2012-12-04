@@ -40,3 +40,7 @@ If it still doesn't work:
 * Did the Boxee logo on the box turn red? If not, there is something still wrong with your USB stick
 * If the logo did turn red, then check if your Boxee Box is connected to the internet. This is required to get the latest version
 * If all else fails, ask on the forums for help
+
+# Something went wrong and now my Boxee Box keeps restarting
+
+This is usually when something is really wrong with the installer on your USB drive. This shouldn't ever happen, but if it does, don't panic. Just unplug the USB stick and everything should work again.
