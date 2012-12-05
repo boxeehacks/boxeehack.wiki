@@ -34,7 +34,7 @@ For TV Shows every TV Show must be in its own folder. And every episode must be 
 
 The 3D and Music overlays use the Genre to identify whether they should be displayed. To add the 3D overlay simply add the genre **3D** to the NFO:
 
-<pre><genre>3D</genre></pre>
+<pre>&lt;genre&gt;3D&lt;/genre&gt;</pre>
 
 To add the Music overlay do the same but then with either **Music** or **Concert**
 
