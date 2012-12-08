@@ -94,3 +94,4 @@ Fill it with:
 **Links**
 https://github.com/Boxee/client-3rdparty - Buildchain for all thirdparty binaries on Boxee Box
 https://build.pub.meego.com/package/show?package=xbmc-gles&project=home%3Aarfoll%3Axbmc-testing - XBMC for Meego (which runs on CE4100 hardware, like the Cocom)
+http://code.google.com/p/googletv-mirrored-source/source/browse/?repo=v1#hg%2Fintel-sdk - Some other code packages that could help with the issues with the intel sdk?
