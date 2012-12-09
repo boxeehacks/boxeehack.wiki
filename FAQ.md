@@ -60,6 +60,10 @@ However we're just human and we forget things, or overlook things. So if somethi
 
 First check:
 
+* Did the logo turn red, but nothing changed? If so go back into _Settings_ -> _Network_ -> _Servers_ and make sure the "Enable Windows file sharing" option is checked. If not enable it, and reboot your Boxee Box.
+
+Nothing? Then check:
+
 * Your USB stick should be formatted and named BOXEE (all uppercase). Also make sure you use at least FAT32 or NTFS and **NOT** FAT (also known as FAT16)
 * Did you put the _content_ of the install folder on the USB disk? And not the entire install folder? You should in the root have only four things: _install.sh_, _uninstall.sh_, _debug.sh_ and _support_
 * Did you make any typos on the Boxee Box? You should _add_ the hack string (;sh /media/BOXEE/install.sh) to your hostname. So if your hostname is "boxeebox" (the default) then you should change it into "boxeebox;sh /media/BOXEE/install.sh". Copy everything exactly including spaces, slashes and capitals vs. lowercase.
@@ -69,6 +73,7 @@ If it still doesn't work:
 
 * Did the Boxee logo on the box turn red? If not, there is something still wrong with your USB stick
 * If the logo did turn red, then check if your Boxee Box is connected to the internet. This is required to get the latest version
+* If you cannot get internet to work copy the "hack" folder into the root of you USB stick. This will make the installer use that one instead of the latest one from the internet
 * If all else fails, ask on the forums for help
 
 # Something went wrong and now my Boxee Box keeps restarting
