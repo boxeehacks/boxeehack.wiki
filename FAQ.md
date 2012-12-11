@@ -38,6 +38,10 @@ The 3D and Music overlays use the Genre to identify whether they should be displ
 
 To add the Music overlay do the same but then with either **Music** or **Concert**
 
+# After install, do I still need the USB stick?
+
+No it is only used during install, and can be removed afterwards.
+
 # How to use telnet and ftp
 
 First find the IP address of your Boxee Box. You'll find it in _Settings_->_Network_->_Network_. It should show under IP address the address you need to use. Then either on a command line, or using the windows Run command enter: `telnet [THAT.IP.ADDRESS] 2323`
