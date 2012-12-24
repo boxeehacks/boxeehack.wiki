@@ -14,11 +14,15 @@ An example of the simplest version of such a plugin:
 
 <pre>
 #!/bin/sh
+
+BASEDIR=`dirname $0`
+
 if [ "$1" == "start" ]; then
-        echo "Plugin Started"
+	chmod +x ${BASEDIR}/bin/test_plugin
+	echo "Test Plugin Started"
 elif [ "$1" == "stop" ]; then
-        echo "Plugin Stopped"
+	echo "Test Plugin Stopped"
 else
-        echo "Unknown command"
+	echo "What now?"
 fi
 </pre>
