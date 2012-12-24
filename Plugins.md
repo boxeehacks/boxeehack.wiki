@@ -18,11 +18,11 @@ An example of the simplest version of such a plugin:
 BASEDIR=`dirname $0`
 
 if [ "$1" == "start" ]; then
-	chmod +x ${BASEDIR}/bin/test_plugin
+	chmod +x ${BASEDIR}/bin/*
 	echo "Test Plugin Started"
 elif [ "$1" == "stop" ]; then
 	echo "Test Plugin Stopped"
 else
-	echo "What now?"
+	echo "Unknown command received"
 fi
 </pre>
