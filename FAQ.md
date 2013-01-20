@@ -52,7 +52,7 @@ Alternatively, you can use FTP to connect to your Boxee Box. In your favorite FT
 
 # I like spiffy blobs and colors. I want more visualisers when listening to music
 
-Boxee has one default boring music visualiser. Can we change that? Yes you can. You can FTP to your Boxee Box and put new visualisers in the projectm folder. These visualisers need to be in the **.milk** format. You can download loads from the ProjectM or XBMC website. We already put three in there to get you started.
+Boxee has one default boring music visualiser. Can we change that? Yes you can. You can FTP to your Boxee Box and put new visualisers in the data/hack/projectm folder. These visualisers need to be in the **.milk** format. You can download loads from the ProjectM or XBMC website. We already put three in there to get you started.
 
 # Does installing BOXEE+ remove any functionality? Like e.g. LiveTV?
 
