@@ -48,7 +48,7 @@ First find the IP address of your Boxee Box. You'll find it in _Settings_->_Netw
 
 You should be greeted with a request for a password. The default password is "secret" but you can change that in the BOXEE+ settings menu.
 
-For FTP simply connect with your favorite FTP client to the same IP address you used for telnet.
+Alternatively, you can use FTP to connect to your Boxee Box. In your favorite FTP client (WinSCP and Filezilla are popular) enter the Boxee Box's IP address as the host name, select FTP (no encryption), leave the port field empty or at 21, and anonymous login. 
 
 # I like spiffy blobs and colors. I want more visualisers when listening to music
 
