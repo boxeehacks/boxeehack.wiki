@@ -2,43 +2,43 @@
 2. If Boxee is running, simply telnet into Boxee Box by ip address and port 9090 - this will bring you to a "connected" screen showing the connection and what the escape character is, upon invoking the escape character this brings you to the 'telnet>' command prompt which uses standard telnet commands:
 
 telnet> status
- Connected to 'ipaddress'
- Operating in obsolete linemode
- Local character echo
- Escape character is 'escapecharacter'.
+*  Connected to 'ipaddress'
+*  Operating in obsolete linemode
+*  Local character echo
+*  Escape character is 'escapecharacter'.
 
 telnet> display
- will flush output when sending interrupt characters.
- won't send interrupt characters in urgent mode.
- will send login name and/or authentication information.
- won't skip reading of ~/.telnetrc file.
- won't map carriage return on output.
- will recognize certain control characters.
- won't turn on socket level debugging.
- won't print hexadecimal representation of network traffic.
- won't print user readable output for "netdata".
- won't show option processing.
- won't print hexadecimal representation of terminal traffic.
+*  will flush output when sending interrupt characters.
+*  won't send interrupt characters in urgent mode.
+*  will send login name and/or authentication information.
+*  won't skip reading of ~/.telnetrc file.
+*  won't map carriage return on output.
+*  will recognize certain control characters.
+*  won't turn on socket level debugging.
+*  won't print hexadecimal representation of network traffic.
+*  won't print user readable output for "netdata".
+*  won't show option processing.
+*  won't print hexadecimal representation of terminal traffic.
 
- echo            [^E]
- escape          [^]]
- rlogin          [off]
- tracefile       "(standard output)"
- flushoutput     [^O]
- interrupt       [^C]
- quit            [^\]
- eof             [^D]
- erase           [^?]
- kill            [^U]
- lnext           [^V]
- susp            [^Z]
- reprint         [^R]
- worderase       [^W]
- start           [^Q]
- stop            [^S]
- forw1           [off]
- forw2           [off]
- ayt             [^T]
+*  echo            [^E]
+*  escape          [^]]
+*  rlogin          [off]
+*  tracefile       "(standard output)"
+*  flushoutput     [^O]
+*  interrupt       [^C]
+*  quit            [^\]
+*  eof             [^D]
+*  erase           [^?]
+*  kill            [^U]
+*  lnext           [^V]
+*  susp            [^Z]
+*  reprint         [^R]
+*  worderase       [^W]
+*  start           [^Q]
+*  stop            [^S]
+*  forw1           [off]
+*  forw2           [off]
+*  ayt             [^T]
 
 3. Once in telnet you should kill run_boxee and Boxee in that order to bring up the live console, where we can make changes such as disabling running Boxee at bootup, which I was unable to accomplish
 
