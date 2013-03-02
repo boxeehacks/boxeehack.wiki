@@ -1,19 +1,20 @@
-This is just a placeholder for me to put down stuff related to my attempt to compile Boxee.
+This is just a placeholder for me to put down stuff related to my attempt to compile Boxee.  Keep note this is for attempting build on a 32-bit Ubuntu - if you are running 64-bit Ubuntu use the python2.4-minimal_2.4.6-1ubuntu3.2.9.10.1_amd64.deb which can be found at
+# wget http://64.12.96.232/pool/main/p/python2.4/python2.4-minimal_2.4.6-1ubuntu3.2.9.10.1_amd64.deb
 
-First you'll need to install Ubuntu Desktop (12.10). I've done so using VMWare Fusion.
+First you'll need to install Ubuntu Desktop (12.10). I've done so using VMWare Fusion (also working on Parallels 12.10 LTS 32 and 64bit versions - preferably LTS for stability - also, use a clean install disk, not the actual 'download from parallels' as this causes the user directories to become virtual and goofing up your paths / making you use '' to avoid this, use a clean disk)
 
 After install is complete, download and extract both the IntelCE SDK and the Boxee 1.5.1 source. It can be found at bbx.boxee.tv . Just log in with your boxee account and you'll find it in the downloads section.
 
 Versions I've been using are:
-boxee-sources-1.5.1-b6a5be1.tar.xz
-Intel-13.11.232647-dist.tar.bz2
+boxee-sources-1.5.1-b6a5be1.tar.xz (boxee source)
+Intel-13.11.232647-dist.tar.bz2 (intelce sdk sources)
 
 From a terminal window do:
 <pre>
 # sudo apt-get install wget patch flex bison gettext libtool autoconf cmake nasm gperf g++ gawk doxygen swig libsdl-image1.2-dev liblzo2-dev php5-cli libncurses5-dev texinfo
 # cd /tmp
-# wget http://launchpadlibrarian.net/24099622/python2.4-minimal_2.4.6-1ubuntu3_i386.deb
-# sudo dpkg --install python2.4-minimal_2.4.6-1ubuntu3_i386.deb
+# wget http://64.12.96.232/pool/main/p/python2.4/python2.4-minimal_2.4.6-1ubuntu3.2.9.10.1_i386.deb
+# sudo dpkg --install python2.4-minimal_2.4.6-1ubuntu3.2.9.10.1_i386.deb
 </pre>
 
 Then install the IntelCE SDK by going into wherever you downloaded the intel sdk and then:
@@ -42,7 +43,7 @@ There are still some things that fail, but not yet sure if essential. Try:
 # sudo make -k
 </pre>
 
-After this is complete you should have the CE4100 SDK installed!
+After this is complete you should have the CE4100 SDK installed! (located in your home user directory /home/username/IntelCE-13.232647 or $HOME/IntelCE-13.232647)
 
 Now setup the Boxee side:
 <pre>
@@ -53,17 +54,25 @@ Now setup the Boxee side:
 # sudo ln -s $HOME/IntelCE-13.232647 /opt/canmore/sdk
 </pre>
 
-Edit your .bashrc and add /opt/canmore/toolchains to the PATH. E.g. by adding:
+Edit your .bash_profile and add /opt/canmore/toolchains to the PATH. E.g. by adding:
+# nano ~/.bash_profile
+E.g. by adding:
 <pre>
 export PATH=/opt/canmore/toolchains:$PATH
 </pre>
 
-Open a new terminal. You should now be able to test whether everything works by running:
+Refresh your .bash_profile by issuing:
+# . ~/.bash_profile (if outside your home directory) if you are inside your home directory simply type:
+# . .bash_profile (that is a space between dots)
+You should now be able to test whether everything works by running:
 <pre>
 # i686-cm-linux-gcc
 </pre>
 
 The build currently still fails horribly. So maybe we'll have to fix more build errors manually.
+(please post any errors that you find) - so far i've found errors in the autoconf files the toolchain uses which has /home/xxx/xxx/xxx/xxx/i686_elf/xxx/xxx.xx instead of my home user - for example, some files should be written with $HOME/path/to/files/needed - instead, the boxee supplied files (not all, but some) have /home/someoen/elses/home/user/path/to/files - after i manually edited those out, the build proceeded...
+
+However, still fails (will keep updating this until all errors are weeded out)
 
 We need to prepare some things for the Boxee build:
 <pre>
@@ -88,7 +97,7 @@ Then:
 </pre>
 Fill it with:
 <pre>
-       media_base_address = 0x28000000
+       media_base_address = 0x28000000  //640M
 </pre>
 
 **Links**
