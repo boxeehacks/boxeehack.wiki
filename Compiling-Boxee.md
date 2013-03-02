@@ -61,18 +61,17 @@ E.g. by adding:
 export PATH=/opt/canmore/toolchains:$PATH
 </pre>
 
-Refresh your .bash_profile by issuing:
-<pre># . ~/.bash_profile</pre> (if outside your home directory) if you are inside your home directory simply type:
+Refresh your .bash_profile by issuing (if outside your home directory):
+<pre># . ~/.bash_profile</pre>  if you are inside your home directory simply type:
 <pre># . .bash_profile</pre> (that is a space between dots)
+
 You should now be able to test whether everything works by running:
 <pre>
 # i686-cm-linux-gcc
 </pre>
 
 The build currently still fails horribly. So maybe we'll have to fix more build errors manually.
-(please post any errors that you find) - so far i've found errors in the autoconf files the toolchain uses which has /home/xxx/xxx/xxx/xxx/i686_elf/xxx/xxx.xx instead of my home user - for example, some files should be written with $HOME/path/to/files/needed - instead, the boxee supplied files (not all, but some) have /home/someoen/elses/home/user/path/to/files - after i manually edited those out, the build proceeded...
-
-However, still fails (will keep updating this until all errors are weeded out)
+(please post any errors that you find) so far i've gotten to the point of ./configure failing at MAD
 
 We need to prepare some things for the Boxee build:
 <pre>
