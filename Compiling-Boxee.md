@@ -1,5 +1,5 @@
 This is just a placeholder for me to put down stuff related to my attempt to compile Boxee.  Keep note this is for attempting build on a 32-bit Ubuntu - if you are running 64-bit Ubuntu use the python2.4-minimal_2.4.6-1ubuntu3.2.9.10.1_amd64.deb which can be found at
-# wget http://64.12.96.232/pool/main/p/python2.4/python2.4-minimal_2.4.6-1ubuntu3.2.9.10.1_amd64.deb
+<pre># wget http://64.12.96.232/pool/main/p/python2.4/python2.4-minimal_2.4.6-1ubuntu3.2.9.10.1_amd64.deb</pre>
 
 First you'll need to install Ubuntu Desktop (12.10). I've done so using VMWare Fusion (also working on Parallels 12.10 LTS 32 and 64bit versions - preferably LTS for stability - also, use a clean install disk, not the actual 'download from parallels' as this causes the user directories to become virtual and goofing up your paths / making you use '' to avoid this, use a clean disk)
 
@@ -55,15 +55,15 @@ Now setup the Boxee side:
 </pre>
 
 Edit your .bash_profile and add /opt/canmore/toolchains to the PATH. E.g. by adding:
-# nano ~/.bash_profile
+<pre># nano ~/.bash_profile</pre>
 E.g. by adding:
 <pre>
 export PATH=/opt/canmore/toolchains:$PATH
 </pre>
 
 Refresh your .bash_profile by issuing:
-# . ~/.bash_profile (if outside your home directory) if you are inside your home directory simply type:
-# . .bash_profile (that is a space between dots)
+<pre># . ~/.bash_profile</pre> (if outside your home directory) if you are inside your home directory simply type:
+<pre># . .bash_profile</pre> (that is a space between dots)
 You should now be able to test whether everything works by running:
 <pre>
 # i686-cm-linux-gcc
