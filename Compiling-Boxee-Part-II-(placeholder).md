@@ -42,7 +42,7 @@ make source
 </pre>
 This downloads all sources needed into the **dl** folder
 <pre>
-make source
+make source-check
 </pre>
 Success!
 
