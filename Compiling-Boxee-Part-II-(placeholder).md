@@ -1,4 +1,4 @@
-Now that I have more free time on my hands, I am attempting at this moment to build on a fresh copy of Ubuntu 12.04.2LTS
+Now that I have more free time on my hands, I am attempting at this moment to build on a fresh copy of Ubuntu 12.04.2LTS (64)
 
 1. Downloaded and unpackaged both source archives from **bbx.boxee.tv** (login required):
 <pre>
