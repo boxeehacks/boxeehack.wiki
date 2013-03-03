@@ -6,15 +6,14 @@ Now that I have more free time on my hands, I am attempting at this moment to bu
 **Intel-13.11.232647-dist.tar.bz2 (IntelCE SDK sources)**
 </pre>
 
-2. Installed extra packages into Ubuntu:
+2. Installed some required packages into Ubuntu:
 <pre
 </pre>
 
 3. Installed the "suggested" packages as well (mostly docs):
 <pre>
 </pre>
-Which in turn suggested more packages (but removed: ):
-<pre>
-</pre>
+
 4. Ran **install** scripts from both **BASE** and **GPL** from inside the unpackaged **Intel-13.11.232647-dist.tar.bz2 (IntelCE SDK sources)** directory, which created folder **IntelCE-13.232647** located at /home/yourusername/IntelCE-13.232647
+
 5. 
