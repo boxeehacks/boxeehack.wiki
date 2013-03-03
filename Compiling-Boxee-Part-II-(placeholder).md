@@ -16,5 +16,5 @@ Now that I have more free time on my hands, I am attempting at this moment to bu
 Which in turn suggested more packages (but removed: ):
 <pre>
 </pre>
-4. Ran **install** scripts from both **BASE** and **GPL** which created folder **IntelCE-13.232647** located at /home/yourusername/IntelCE-13.232647
+4. Ran **install** scripts from both **BASE** and **GPL** from inside the unpackaged **Intel-13.11.232647-dist.tar.bz2 (IntelCE SDK sources)** directory, which created folder **IntelCE-13.232647** located at /home/yourusername/IntelCE-13.232647
 5. 
