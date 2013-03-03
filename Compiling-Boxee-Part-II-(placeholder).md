@@ -73,7 +73,7 @@ Rerun:
 <pre>
 sudo make
 </pre>
-More errors.... to resolve the conflicts in dependencies that Boxee/Intel haven't included in these "open source" files... edit the following files: edl.mk, smd_sample_apps.mk, audio.mk, sec.mk (located in packages directory) and remove the calls of DEPS+= 
+More errors.... to resolve the conflicts in dependencies that Boxee/Intel haven't included in these "open source" files... edit the following files: edl.mk, smd_sample_apps.mk, audio.mk, sec.mk, display.mk (located in packages directory) and remove these calls of DEPS+= 
 <pre>
 </pre>
 
