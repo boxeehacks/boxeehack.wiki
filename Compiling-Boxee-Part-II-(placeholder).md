@@ -47,4 +47,6 @@ Those entries are located at the top of each file's DEPS+=
 
 </pre>
 
-7. Halt, all stop - Boxee does not provide **all** sources, compilation cannot complete - IntelCE4100 SDK incomplete - will attempt another time with other Intel SDKs...
+7. Halt, all stop - Boxee does not provide **all** sources, compilation cannot complete - IntelCE4100 SDK incomplete - will attempt another time with other Intel SDKs... only binaries that completed are:
+<pre>
+</pre>
