@@ -75,6 +75,11 @@ sudo make
 </pre>
 More errors.... to resolve the conflicts in dependencies that Boxee/Intel haven't included in these "open source" files... edit the following files: edl.mk, smd_sample_apps.mk, audio.mk, sec.mk, display.mk (located in packages directory) and remove these calls of DEPS+= 
 <pre>
+hdmi_hdcp - display.mk
+audio_fw - audio.mk
+flash_appdata - sec.mk
+audio_fw - smd_sample_apps.mk
+flash_appdata - edl.mk
 </pre>
 
 9.  Once all those deps are removed from the package files you can now safely (almost) run:
