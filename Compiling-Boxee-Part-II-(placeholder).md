@@ -49,4 +49,14 @@ Those entries are located at the top of each file's DEPS+=
 
 7. Halt, all stop - Boxee does not provide **all** sources, compilation cannot complete - IntelCE4100 SDK incomplete - will attempt another time with other Intel SDKs... only binaries that completed are:
 <pre>
+
+</pre>
+
+8. Attempt build of Boxee even though IntelCE SDK is incomplete...
+<pre>
+Add "DisableHWTextureUpload=1" in /opt/canmore/IntelCE/etc/powervr.ini .
+</pre>
+<pre>
+edit /opt/canmore/IntelCE/etc/platform_config/ce4100/platform_config.hcfg:
+       media_base_address = 0x28000000      //640M
 </pre>
