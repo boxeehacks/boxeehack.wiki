@@ -58,7 +58,7 @@ We added ".orig" to the version, and we changed the site link to: "http://snapsh
 
 7. Halt, all stop - Boxee does not provide **all** sources, compilation cannot complete - IntelCE4100 SDK incomplete - will attempt another time with other Intel SDKs... only binaries that completed are:
 <pre>
-
+bzImage redboot_flash_nand.bin redboot_flash_nor.bin redboot_HD_withnand.bin redboot_HD_withnor.bin
 </pre>
 
 8. Attempt build of Boxee even though IntelCE SDK is incomplete...
