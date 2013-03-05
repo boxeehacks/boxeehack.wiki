@@ -76,3 +76,5 @@ Add "media_base_address = 0x28000000" in /opt/canmore/IntelCE/etc/platform_confi
 <pre>
 sudo nano /opt/canmore/IntelCE/etc/platform_config/ce4100/platform_config.hcfg
 </pre>
+
+9. Currently stopping at **config.status: error: cannot find input file: `BoxeeHal/server/Makefile.in'**
