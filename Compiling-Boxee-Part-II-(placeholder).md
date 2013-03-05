@@ -66,7 +66,13 @@ We added ".orig" to the version, and we changed the site link to: "http://snapsh
 bzImage redboot_flash_nand.bin redboot_flash_nor.bin redboot_HD_withnand.bin redboot_HD_withnor.bin
 </pre>
 
-8. Attempt build of Boxee even though IntelCE SDK is incomplete...
+8. We must edit the config.h file:
+<pre>
+ cd /opt/canmore/IntelCE/include
+ sudo mv config.h config.h.orig
+</pre>
+
+9. Attempt build of Boxee even though IntelCE SDK is incomplete...
 Add "DisableHWTextureUpload=1" in /opt/canmore/IntelCE/etc/powervr.ini
 <pre>
 sudo nano /opt/canmore/IntelCE/etc/powervr.ini
@@ -77,7 +83,7 @@ Add "media_base_address = 0x28000000" in /opt/canmore/IntelCE/etc/platform_confi
 sudo nano /opt/canmore/IntelCE/etc/platform_config/ce4100/platform_config.hcfg
 </pre>
 
-9. Currently stopping at **config.status: error: cannot find input file: `BoxeeHal/server/Makefile.in'**
+10. Currently stopping at **config.status: error: cannot find input file: `BoxeeHal/server/Makefile.in'**
 Fixed by:
 <pre>
 fixed by creating the directory **boxee-sources-1.5.1-b6a5be1/BoxeeHal/server** and placing the **Makefile.in** which is found in the **boxee-sources-1.5.1-b6a5be1/Makefile.in** sources main directory into the newly created directory **boxee-sources-1.5.1-b6a5be1/Boxee-1.5.1.xxBoxeeHal/server/
