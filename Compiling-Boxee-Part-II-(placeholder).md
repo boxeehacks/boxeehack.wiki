@@ -23,7 +23,7 @@ sudo apt-get install texinfo
 
 We also need to install:
 <pre>
-
+sudo apt-get install sec rc libgdl gdbserver libpt-dev 
 </pre>
 
 4. Ran **install** scripts from both **BASE** and **GPL** from inside the unpackaged **Intel-13.11.232647-dist.tar.bz2 (IntelCE SDK sources)** directory, which created folder **IntelCE-13.232647** located at ~/IntelCE-13.232647
