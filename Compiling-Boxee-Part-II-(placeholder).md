@@ -78,3 +78,11 @@ sudo nano /opt/canmore/IntelCE/etc/platform_config/ce4100/platform_config.hcfg
 </pre>
 
 9. Currently stopping at **config.status: error: cannot find input file: `BoxeeHal/server/Makefile.in'**
+Fixed by:
+<pre>
+fixed by creating the directory **boxee-sources-1.5.1-b6a5be1/BoxeeHal/server** and placing the **Makefile.in** which is found in the **boxee-sources-1.5.1-b6a5be1/Makefile.in** sources main directory into the newly created directory **boxee-sources-1.5.1-b6a5be1/Boxee-1.5.1.xxBoxeeHal/server/
+</pre>
+
+10. Preparing to run:
+<pre>
+</pre>
