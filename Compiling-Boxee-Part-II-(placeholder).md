@@ -42,6 +42,15 @@ remove this entry: flash_appdata from edl.mk
 
 Those entries are located at the top of each file's DEPS+=
 
+We also need to change the package fakeroot.mk file since the site link has changed:
+<pre>
+FAKEROOT_VERSION:=1.14.4.orig 
+FAKEROOT_SOURCE:=fakeroot_$(FAKEROOT_VERSION).tar.bz2
+FAKEROOT_SITE:=http://snapshot.debian.org/archive/debian/20091115T102939Z/pool/main/f/fakeroot/   		
+FAKEROOT_CAT:=$(BZCAT)
+</pre>
+We added ".orig" to the version, and we changed the site link to: "http://snapshot.debian.org/archive/debian/20091115T102939Z/pool/main/f/fakeroot/"
+
 6.  Once all those deps are removed from the package files you can now safely (almost) run:
 <pre>
 
@@ -53,10 +62,12 @@ Those entries are located at the top of each file's DEPS+=
 </pre>
 
 8. Attempt build of Boxee even though IntelCE SDK is incomplete...
+Add "DisableHWTextureUpload=1" in /opt/canmore/IntelCE/etc/powervr.ini
 <pre>
-Add "DisableHWTextureUpload=1" in /opt/canmore/IntelCE/etc/powervr.ini .
+sudo nano /opt/canmore/IntelCE/etc/powervr.ini
 </pre>
+
+Add "media_base_address = 0x28000000" in /opt/canmore/IntelCE/etc/platform_config/ce4100/platform_config.hcfg
 <pre>
-edit /opt/canmore/IntelCE/etc/platform_config/ce4100/platform_config.hcfg:
-       media_base_address = 0x28000000      //640M
+sudo nano /opt/canmore/IntelCE/etc/platform_config/ce4100/platform_config.hcfg
 </pre>
