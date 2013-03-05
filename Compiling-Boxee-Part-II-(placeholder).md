@@ -21,6 +21,11 @@ Also I installed:
 sudo apt-get install texinfo
 </pre>
 
+We also need to install:
+<pre>
+
+</pre>
+
 4. Ran **install** scripts from both **BASE** and **GPL** from inside the unpackaged **Intel-13.11.232647-dist.tar.bz2 (IntelCE SDK sources)** directory, which created folder **IntelCE-13.232647** located at ~/IntelCE-13.232647
 
 5. Now the IntelCE SDK is ready to be compiled, but first we must make some edits to the files **edl.mk, smd_sample_apps.mk, audio.mk, sec.mk, display.mk** which are located in the ~/IntelCE-13.232647/package directory.  Apparently the packages **hdmi_hdcp, audio_fw, flash_appdata** were not included, go figure...
