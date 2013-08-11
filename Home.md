@@ -22,7 +22,7 @@ Welcome to the Boxee+ Wiki page. Please feel free to contribute any information 
 * Start by downloading the install package and unzipping it somewhere on your harddrive:
  [Click here to download latest Boxee+](https://github.com/boxeehacks/boxeehack/archive/master.zip)
 
-* Format a USB stick or SD card and name it 'BOXEE' (be sure to use only capitals)
+* Format a USB stick (FAT32 or NTFS) or SD card and name it 'BOXEE' (be sure to use only capitals)
 
 * Copy the contents of the 'install' folder that you downloaded earlier to the USB stick or SD card
 
