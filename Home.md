@@ -32,7 +32,7 @@ Welcome to the Boxee+ Wiki page. Please feel free to contribute any information 
 
 * Enable 'Enable Windows file sharing'
 
-* Add ';sh /media/BOXEE/install.sh' to your 'Host Name'. After you're done it should look like 'boxeebox;sh /media/BOXEE/install.sh'
+* Add ';sh /media/BOXEE/install.sh' to your 'Host Name'. After you're done it should look like 'boxeebox;sh /media/BOXEE/install/install.sh'
 
 * Navigate away from the 'Servers' screen. Your Boxee Box's logo will turn red and the install will begin
 
