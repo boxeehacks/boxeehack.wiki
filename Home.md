@@ -19,6 +19,9 @@ Welcome to the Boxee+ Wiki page. Please feel free to contribute any information 
 
 #INSTALLING BOXEE+
 ## Procedure
+
+*Warning: This is not the last version.
+
 * Start by downloading the install package and unzipping it somewhere on your harddrive:
  [Click here to download latest Boxee+](https://github.com/boxeehacks/boxeehack/archive/master.zip)
 
