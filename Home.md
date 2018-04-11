@@ -3,21 +3,21 @@
 Welcome to the Boxee+ Wiki page. Please feel free to contribute any information you think is necessary.
 
 # Boxee+ Features
-##New features
+## New features
 - Adds the Music section back to the Home screen
 - Adds fan art for TV Shows and Movies
 - Overlays for 3D movies and Concerts
 - New (optional) subtitle search system
 - More view modes
 
-##Improvements
+## Improvements
 - Faster HD streaming
 - Better VPN performance (MTU tweak)
 - Faster UI
 - Access to a bunch of advanced settings
 
 
-#INSTALLING BOXEE+
+# INSTALLING BOXEE+
 ## Procedure
 
 *Warning: This is not the last version.
